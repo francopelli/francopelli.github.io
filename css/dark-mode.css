@@ -18,6 +18,21 @@
     filter: invert(1) brightness(1.5) !important;
   }
 
+  /* Mobile menu & navigation icons */
+  nav img,
+  .nav img,
+  .menu img,
+  .mobile-menu img,
+  button img {
+    filter: invert(1) brightness(1.5) !important;
+  }
+
+  /* If mobile uses a hamburger icon made of lines/spans */
+  .hamburger span,
+  .menu-icon span {
+    background-color: #e0e0e0 !important;
+  }
+
   /* Markdown body text, links, and blockquotes */
   section.main .content .markdown p,
   section.main .content .markdown li {
