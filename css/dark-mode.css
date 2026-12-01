@@ -11,6 +11,13 @@
     color: #ffffff !important;
   }
 
+  /* Invert black icon images so they turn white */
+  section.header .icons img,
+  .icons img,
+  img.icon {
+    filter: invert(1) brightness(1.5) !important;
+  }
+
   /* Markdown body text, links, and blockquotes */
   section.main .content .markdown p,
   section.main .content .markdown li {
